@@ -23,7 +23,7 @@ https://docs.microsoft.com/ja-jp/minecraft/creator/documents/addonpackinstallati
 ### 重要！
 * **ワールドの制作時に実験的機能をすべて有効にしてください。** 一部の機能が正しく利用できなくなります。
 * 他のビヘイビアパックと一緒にこのアドオンを使わないでください。
-<img src="https://github.com/user-attachments/assets/0800055c-c46c-4e27-bf2e-c5681e650f50" width="800">
+<img src="image/home/important.png" width="800">
 <br>
 
 ## アドオンの進め方
