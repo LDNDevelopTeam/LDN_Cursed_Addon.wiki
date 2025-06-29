@@ -21,11 +21,9 @@
 https://docs.microsoft.com/ja-jp/minecraft/creator/documents/addonpackinstallation?tabs=Windows10
 
 ### 重要！
-* ~~**ワールドの制作時に実験的機能をすべて有効にしてください。** 一部の機能が正しく利用できなくなります。~~
-
-* 現在のバージョンでは、追加コンテンツ クリエイターの**「カスタムコンポーネント V2」のみをオフにして**ください。それ以外は有効にしてください。
+* **ワールドの制作時に実験的機能をすべて有効にしてください。** 一部の機能が正しく利用できなくなります。
 * 他のビヘイビアパックと一緒にこのアドオンを使わないでください。
-<img src="https://github.com/user-attachments/assets/e5a4bf70-dbe3-4474-9342-f971721560ff" width="800">
+<img src="image/home/important.png" width="800">
 <br>
 
 ## アドオンの進め方
@@ -42,3 +40,20 @@ https://docs.microsoft.com/ja-jp/minecraft/creator/documents/addonpackinstallati
 * ドッキリ要素(？)があります。心臓の弱い方は一応注意してください。
 * ブルスクやノイズなどの目に悪い可能性のある描写もあります。やる際は念のため注意して部屋を明るくして楽しんでください。
 * 心臓の弱い方、医師の相談を受けている方、発作などがある方などは、プレイを控えるようにお願いします。
+
+## 作成者クレジット
+====CREDIT====
+福知山よんぱち (Tester,Code)
+Kagaribi172 (Code,Texture)
+親子丼株式会社 (Tester)
+Shiumano (Tester)
+tutinoko9900(Code)
+sakurago(Texture)
+
+====SUB_CREDIT====
+Tei(Texture)
+Test_Alpha(Texture)
+
+====Special thanks====
+LDN Server - LDNS
+ドクターナバの研究所 所長 ナバ
