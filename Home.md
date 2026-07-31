@@ -7,6 +7,7 @@
 <br>・[アイテム](https://github.com/LDNServer/LDN_Cursed_Addon/wiki/%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0)
 <br>・[建物](https://github.com/LDNServer/LDN_Cursed_Addon/wiki/%E5%BB%BA%E7%89%A9)
 <br>・[要素](https://github.com/LDNServer/LDN_Cursed_Addon/wiki/%E8%A6%81%E7%B4%A0)
+<br>・[バイオーム](https://github.com/LDNServer/LDN_Cursed_Addon/wiki/%E3%83%90%E3%82%A4%E3%82%AA%E3%83%BC%E3%83%A0)
 
 ### このアドオンを使うにあたって
 * このアドオンの導入は自己責任でお願いします。このアドオンを導入した場合に生じた損害について、製作者側は一切の責任を負いかねますのであらかじめご了承ください。
